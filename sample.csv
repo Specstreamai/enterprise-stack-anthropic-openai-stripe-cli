@@ -1,0 +1,51 @@
+company_name,domain,stack_description,domain_authority,country,server_platform,hiring_status,source
+HackerOne,hackerone.com,"Anthropic, Google, OpenAI, and Stripe",69,United States,Cloudflare,Not hiring,https://www.hackerone.com/terms/subprocessors
+Redis,redis.io,"Anthropic, Google, OpenAI, and Stripe",68,United States,Cloudflare,Not hiring,https://redis.io/legal/subprocessors/
+Hemingwayapp,hemingwayapp.com,"Anthropic, Google, OpenAI, and Stripe",62,United States,Cloudflare,Not hiring,https://hemingwayapp.com/legal/subprocessor-list
+Hackerrank,hackerrank.com,"Anthropic, Google, OpenAI, and Stripe",61,Global,Nginx,Not hiring,https://appetize.hackerrank.com/subprocessors
+Luma,luma.com,"Anthropic, Google, OpenAI, and Stripe",61,United States,Cloudflare,Not hiring,https://luma.com/subprocessors
+CodeSignal,codesignal.com,"Anthropic, Google, OpenAI, and Stripe",58,United States,Vercel,Not hiring,https://trust.codesignal.com/subprocessors
+Replit,replit.com,"Anthropic, Google, OpenAI, and Stripe",58,United States,Cloudflare,Not hiring,https://replit.com/subprocessors
+Deepgram,deepgram.com,"Anthropic, Google, OpenAI, and Stripe",57,Global,Netlify,Not hiring,https://deepgram.com/privacy/subprocessors
+ZeroBounce,zerobounce.net,"Anthropic, Google, OpenAI, and Stripe",56,United States,Cloudflare,Not hiring,https://www.zerobounce.net/docs/about-zerobounce/subprocessors-and-service-providers
+Fly,fly.io,"Anthropic, Google, OpenAI, and Stripe",55,United States,Nginx,Not hiring,https://fly.io/legal/sub-processors/
+Glideapps,glideapps.com,"Anthropic, Google, OpenAI, and Stripe",55,Global,Nginx,Not hiring,https://www.glideapps.com/legal/subprocessors
+Jobber,getjobber.com,"Anthropic, Google, OpenAI, and Stripe",55,United States,Cloudflare,Not hiring,https://www.getjobber.com/subprocessors/
+Podium,podium.com,"Anthropic, Google, OpenAI, and Stripe",55,Global,Cloudflare,Not hiring,https://trust.podium.com/subprocessors
+Crisp,crisp.chat,"Anthropic, Google, OpenAI, and Stripe",54,United States,Cloudflare,Not hiring,https://crisp.chat/en/sub-processors/
+Getambassador,getambassador.com,"Anthropic, Google, OpenAI, and Stripe",54,United States,Cloudflare,Not hiring,https://trust.getambassador.com/subprocessors
+Givebutter,givebutter.com,"Anthropic, Google, OpenAI, and Stripe",54,Global,Cloudflare,Not hiring,https://trust.givebutter.com/subprocessors
+Fillout,fillout.com,"Anthropic, Google, OpenAI, and Stripe",52,Global,Cloudflare,Not hiring,https://www.fillout.com/help/subprocessors
+Egnyte,egnyte.com,"Anthropic, Google, OpenAI, and Stripe",51,United States,Nginx,Not hiring,https://www.egnyte.com/subcontractors
+Supademo,supademo.com,"Anthropic, Google, OpenAI, and Stripe",50,Global,Cloudflare,Not hiring,https://supademo.com/privacy-policy/subprocessors
+Localizejs,localizejs.com,"Anthropic, Google, OpenAI, and Stripe",49,United States,Cloudflare,Hiring (4 open roles),https://localizejs.com/legal/service-providers
+GlossGenius,glossgenius.com,"Anthropic, Google, OpenAI, and Stripe",49,United States,Cloudflare,Not hiring,https://glossgenius.com/legal/subprocessors
+Scribehow,scribehow.com,"Anthropic, Google, OpenAI, and Stripe",49,United States,Cloudflare,Not hiring,https://trust.scribehow.com/subprocessors
+"Hasura, Inc.",hasura.io,"Anthropic, Google, OpenAI, and Stripe",48,United States,Cloudflare,Not hiring,https://hasura.io/legal/subprocessors
+Hunter,hunter.io,"Anthropic, Google, OpenAI, and Stripe",48,United States,Cloudflare,Not hiring,https://hunter.io/subprocessors
+Planner5D,planner5d.com,"Anthropic, Google, OpenAI, and Stripe",48,Lithuania,Nginx,Not hiring,https://planner5d.com/pages/subprocessors-list
+E Learning mit Lecturio,lecturio.de,"Anthropic, Google, OpenAI, and Stripe",47,Germany,Apache,Not hiring,https://www.lecturio.de/datenschutz/unterauftragsverarbeiter/
+Pydantic,pydantic.dev,"Anthropic, Google, OpenAI, and Stripe",47,Global,Cloudflare,Not hiring,https://pydantic.dev/legal/cloud-subprocessors
+GitKraken,gitkraken.com,"Anthropic, Google, OpenAI, and Stripe",46,United States,Cloudflare,Not hiring,https://www.gitkraken.com/sub-processors
+HiHello,hihello.me,"Anthropic, Google, OpenAI, and Stripe",46,United States,Google Cloud,Not hiring,https://www.hihello.com/legal/subprocessors
+ProductLift,productlift.dev,"Anthropic, Google, OpenAI, and Stripe",46,European Union,Nginx,Not hiring,https://www.productlift.dev/legal/subprocessors/
+Userback,userback.io,"Anthropic, Google, OpenAI, and Stripe",46,United States,Cloudflare,Not hiring,https://userback.io/userback-subprocessors/
+Workspot,workspot.com,"Anthropic, Google, OpenAI, and Stripe",46,Global,Nginx,Not hiring,https://docs.workspot.com/docs/list-of-sub-processors
+Mighty Networks,mightynetworks.com,"Anthropic, Google, OpenAI, and Stripe",45,Global,Netlify,Not hiring,https://trust.mightynetworks.com/subprocessors
+Digital Matter,digitalmatter.com,"Anthropic, Google, OpenAI, and Stripe",44,United States,Heroku,Not hiring,https://www.digitalmatter.com/privacy-subprocessors/
+Planning Center,planningcenter.com,"Anthropic, Google, OpenAI, and Stripe",44,Global,Vercel,Not hiring,https://www.planningcenter.com/subprocessors
+DoiT,doit.com,"Anthropic, Google, OpenAI, and Stripe",42,Global,Cloudflare,Not hiring,https://help.doit.com/docs/vendor-information/subprocessors
+Hex Technologies,hex.tech,"Anthropic, Google, OpenAI, and Stripe",42,United States,Cloudflare,Not hiring,https://learn.hex.tech/docs/legal/subprocessors
+Lecturio,lecturio.com,"Anthropic, Google, OpenAI, and Stripe",42,Germany,Apache,Not hiring,https://www.lecturio.com/dataprotection/sub-processor/
+ThingsBoard,thingsboard.io,"Anthropic, Google, OpenAI, and Stripe",42,Global,Cloudflare,Not hiring,https://thingsboard.io/trust-center/subprocessors/
+Arcade,arcade.software,"Anthropic, Google, OpenAI, and Stripe",40,United States,Vercel,Not hiring,https://www.arcade.software/subprocessors
+Protern,protern.io,"Anthropic, Google, OpenAI, and Stripe",40,United States,Cloudflare,Not hiring,https://protern.io/pages/subprocessors
+RouteThis,routethis.com,"Anthropic, Google, OpenAI, and Stripe",40,United States,Cloudflare,Not hiring,https://www.routethis.com/privacy-policy/sub-processors
+Cledara Limited,cledara.com,"Anthropic, Google, OpenAI, and Stripe",39,Spain,Cloudflare,Not hiring,https://trust.cledara.com/subprocessors
+Dover,dover.com,"Anthropic, Google, OpenAI, and Stripe",39,United States,Cloudflare,Not hiring,https://www.dover.com/subprocessors
+Heptabase,heptabase.com,"Anthropic, Google, OpenAI, and Stripe",39,Global,Vercel,Not hiring,https://heptabase.com/subprocessors
+Kangaroo Rewards,kangaroorewards.com,"Anthropic, Google, OpenAI, and Stripe",39,United States,Cloudflare,Not hiring,https://loyalty.kangaroorewards.com/privacy-and-security/subprocessors/
+Waybook,waybook.com,"Anthropic, Google, OpenAI, and Stripe",39,United States,Cloudflare,Not hiring,https://www.waybook.com/subprocessors
+GoLinks,golinks.io,"Anthropic, Google, OpenAI, and Stripe",38,United States,Apache,Not hiring,https://prod01.golinks.io/subprocessors.php
+Kasava,kasava.dev,"Anthropic, Google, OpenAI, and Stripe",38,Global,Vercel,Not hiring,https://www.kasava.dev/subprocessors
+Hirex,gethirex.com,"Anthropic, Google, OpenAI, and Stripe",36,Ireland,Cloudflare,Hiring (19 open roles),https://gethirex.com/trust/sub-processors
